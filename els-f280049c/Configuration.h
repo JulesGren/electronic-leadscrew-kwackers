@@ -64,8 +64,8 @@
 //================================================================================
 
 // Steps and microsteps
-#define STEPPER_MICROSTEPS 4
-#define STEPPER_RESOLUTION 10000
+#define STEPPER_MICROSTEPS 16  // actually 4
+#define STEPPER_RESOLUTION 2000 // actually 8000
 
 // Separate step and microstep settings for feed rates.  Redefine these if your
 // lathe has a separate feed drive train with a different ratio.
